@@ -1,0 +1,6 @@
+// Active: 1795816930115@@HenriqueOliveira@null@sample_mflix
+db("sample_mflix").collection("movies").aggregate([
+    {
+        $skip: 10
+    }
+]);

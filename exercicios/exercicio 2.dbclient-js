@@ -1,0 +1,10 @@
+// Active: 1795816930115@@HenriqueOliveira@null@sample_mflix
+db("sample_mflix").collection("movies").aggregate([
+    {
+        $project: {
+            title: 1,
+            year: 1,
+            _id: 0
+        }
+    }
+]);
