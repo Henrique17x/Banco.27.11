@@ -1,0 +1,3 @@
+db("sample_mflix").collection("movies").countDocuments({
+    genres: "Comedy"
+});

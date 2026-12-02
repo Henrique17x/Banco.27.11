@@ -1,0 +1,9 @@
+// Active: 1796161213375@@HenriqueOliveira@null@sample_mflix
+db("sample_mflix").collection("movies").aggregate([
+    {
+        $project: {
+            title: 1,
+            quantidade: { $size: { $ifNull: ["$genres", []] } }
+        }
+    }
+]);

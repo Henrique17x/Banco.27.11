@@ -1,0 +1,4 @@
+// Active: 1796161213375@@HenriqueOliveira@null@sample_mflix
+db("sample_mflix").collection("movies").aggregate([
+{ $match: { cast: "Edna Purviance" } }
+]);

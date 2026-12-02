@@ -1,0 +1,17 @@
+// Active: 1796161213375@@HenriqueOliveira@null@sample_mflix
+db("sample_mflix").collection("movies").aggregate([
+    {
+        $lookup: {
+            from: "comments",
+            localField: "_id",
+            foreignField: "movie_id",
+            as: "comentarios"
+        }
+    },
+    {
+        $match: {
+            "comentarios.2": { $exists: true }
+        }
+    }
+]);
+

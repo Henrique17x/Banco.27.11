@@ -1,0 +1,8 @@
+// Active: 1796161213375@@HenriqueOliveira@null@sample_mflix
+db("sample_mflix").collection("movies").aggregate([
+    {
+        $match: {
+            "imdb.votes": { $gt: 10000 }
+        }
+    }
+]);

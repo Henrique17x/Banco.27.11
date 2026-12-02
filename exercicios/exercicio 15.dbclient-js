@@ -1,0 +1,8 @@
+
+db("sample_mflix").collection("movies").aggregate([
+    {
+        $match: {
+            "imdb.rating": {$gt: 8}
+        }
+    }
+]);
